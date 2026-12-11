@@ -18,11 +18,11 @@ class MedianTest : FreeSpec({
 
     // Write four more tests here
     "Median should be 3" {
-        median(listOf(1.0f, 3.0f, 2.0f)) shouldBe 3.0f
+        median(listOf(1.0f, 3.0f, 2.0f)) shouldBe 2.0f
     }
 
     "Median should be 5.6" {
-        median(listOf(1.3f, 5.6f, 4.88f, 4.56f)) shouldBe 5.6f
+        median(listOf(1.3f, 5.6f, 4.88f, 4.56f)) shouldBe (4.72f plusOrMinus tolerance)
     }
 
     "Median should be 2.2" {
@@ -30,7 +30,7 @@ class MedianTest : FreeSpec({
     }
 
     "Median should be 8" {
-        median(listOf(8.0f, 3.0f)) shouldBe 8.0f
+        median(listOf(8.0f, 3.0f)) shouldBe (5.5f plusOrMinus tolerance)
     }
 
 })
